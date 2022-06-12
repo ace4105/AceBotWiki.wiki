@@ -1,3 +1,6 @@
+# Syntax
+In the following pages, an argument wrapped in < > is **required** while and argument wrapped in [ ] is **optional**.
+
 # Role Management
 
 ## !addrole
@@ -60,3 +63,9 @@ Addable roles can be added and removed by server members using the _**!addrole**
 **Arguments**
 
 A list of roles to remove from the list of addable roles. The roles could be the role name (which must be wrapped in quotations if more than one word), the role ID number, or a mention of the role.
+
+# RNG Based Commands
+
+## !flipcoin
+**Example**
+`!flipcoin [N]`
