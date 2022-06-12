@@ -2,16 +2,16 @@
 
 ## !addrole
 
-### Who can use the command?
+**Who can use the command?**
 
 Everyone.
 
-### What does it do?
+**What does it do?**
 
 The _**!addrole**_ command allows server members to add roles from a list of roles indicated
 by the server owner as addable.
 
-### Arguments
+**Arguments**
 
 If provided no argument, the bot will provide a list of addable roles.
 To add a role use the command with the index of the role you wish to add as the only argument.
