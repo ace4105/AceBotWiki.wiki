@@ -1,6 +1,6 @@
 # Role Management #
 
-### ***!addrole*** ###
+## !addrole ##
 
 ** Who can use the command? ***
 
@@ -16,7 +16,7 @@ by the server owner as addable.
 If provided no argument, the bot will provide a list of addable roles.
 To add a role use the command with the index of the role you wish to add as the only argument.
 
-### ***!removerole*** ###
+## !removerole ##
 ** Who can use the command? ***
 
 Everyone.
@@ -31,7 +31,7 @@ by the server owner as addable.
 If provided no argument, the bot will provide a list of addable roles.
 To remove a role use the command with the index of the role you wish to remove as the only argument.
 
-### ***!makeroleaddable*** ###
+## !makeroleaddable ##
 
 ** Who can use the command? ***
 
@@ -46,7 +46,7 @@ Addable roles can be added and removed by server members using the ***!addrole**
 
 A list of roles to make addable. The roles could be the role name (which must be wrapped in quotations if more than one word), the role ID number, or a mention of the role.
 
-### ***!makerolenotaddable*** ###
+## !makerolenotaddable ##
 
 ** Who can use the command? ***
 
