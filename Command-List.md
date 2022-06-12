@@ -1,5 +1,5 @@
 # Syntax
-In the following pages, an argument wrapped in < > is **required** while and argument wrapped in [ ] is **optional**.
+In the following pages, an argument wrapped in < > is **required** while an argument wrapped in [ ] is **optional**.
 
 # Role Management
 
