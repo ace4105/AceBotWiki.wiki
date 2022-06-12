@@ -4,6 +4,10 @@ In the following pages, an argument wrapped in < > is **required** while an argu
 # Role Management
 
 ## !addrole
+**Usage** `!addrole [i]`
+
+The optional argument `i` is the index corresponding to the role you wish to add.
+If the command is used without an argument, the list of addable roles will be returned.
 
 **Who can use the command?**
 
@@ -14,12 +18,12 @@ Everyone.
 The _**!addrole**_ command allows server members to add roles from a list of roles indicated
 by the server owner as addable.
 
-**Arguments**
-
-If provided no argument, the bot will provide a list of addable roles.
-To add a role use the command with the index of the role you wish to add as the only argument.
-
 ## !removerole
+**Usage** `!removerole [i]`
+
+The optional argument `i` is the index corresponding to the role you wish to remove.
+If the command is used without an argument, the list of removeable roles will be returned.
+
 **Who can use the command?**
 
 Everyone.
@@ -28,11 +32,6 @@ Everyone.
 
 The _**!removerole**_ command allows server members to remove roles from a list of roles indicated
 by the server owner as addable.
-
-**Arguments**
-
-If provided no argument, the bot will provide a list of addable roles.
-To remove a role use the command with the index of the role you wish to remove as the only argument.
 
 ## !makeroleaddable
 
@@ -67,5 +66,5 @@ A list of roles to remove from the list of addable roles. The roles could be the
 # RNG Based Commands
 
 ## !flipcoin
-**Example**
-`!flipcoin [N]`
+
+**Usage**`!flipcoin [N]`
