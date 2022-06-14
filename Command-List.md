@@ -41,7 +41,7 @@ Only the server owner.
 
 **What does it do?**
 
-The _**!makeroleaddable**_ command allows the server owner to set a role as an addable roles.
+The _**!makeroleaddable**_ command allows the server owner to set a role as an addable role.
 Addable roles can be added and removed by server members using the _**!addrole**_ command.
 
 **Arguments**
@@ -56,7 +56,7 @@ Only the server owner.
 
 **What does it do?**
 
-The _**!makerolenotaddable**_ command allows the server owner to remove a role from the list of addable roles.
+The _**!makerolenotaddable**_ command allows the server owner to remove a role from the list of addable role.
 Addable roles can be added and removed by server members using the _**!addrole**_ command.
 
 **Arguments**
