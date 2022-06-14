@@ -68,3 +68,59 @@ A list of roles to remove from the list of addable roles. The roles could be the
 ## !flipcoin
 
 **Usage**`!flipcoin [N]`
+
+**Who can use the command?**
+
+Everyone.
+
+**What does it do?**
+
+This command will return the result of a coin flip. If used without the optional argument `N`, then the result of a single coin flip is returned. If the optional argument is supplied in the form of an integer, the bot will return the result of `N` coin flips.
+
+## !rolldie
+
+**Usage** `!rolldie [N]`
+
+**Who can use the command?**
+
+Everyone.
+
+**What does it do?**
+
+This command will return the result of the roll of a single die. If used without the optional argument `N`, then the result of a single die roll will be returned. If the optional argument is supplied as an integer, the bot will return the result of `N` coin flips.
+
+## !rolldice
+
+**Usage** `!rolldice`
+
+**Who can use the command?**
+
+Everyone.
+
+**What does it do?**
+
+This command will return the result of the roll of a pair of dice.
+
+## !randomtrio 
+
+**Usage** `!rolldice <N> <player1> <player2> ... <player N*3>`
+
+**Who can use the command?**
+
+Everyone.
+
+**What does it do?**
+
+The ***!randomtrio*** command will shuffle `N` * 3 players into `N` random trios. The user must supply all arguments, otherwise the bot will return a help message explaining how to use the command.
+
+## !randomduo 
+
+**Usage** `!rolldice <N> <player1> <player2> ... <player N*2>`
+
+**Who can use the command?**
+
+Everyone.
+
+**What does it do?**
+
+The ***!randomduo*** command will shuffle `N` * 2 players into `N` random duos. The user must supply all arguments, otherwise the bot will return a help message explaining how to use the command.
