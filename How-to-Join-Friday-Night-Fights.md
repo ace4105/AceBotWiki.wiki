@@ -1,6 +1,6 @@
 # Step 1
 Join The Stacked Deck Discord server with this link:
-discord.gg/thestackeddeck.
+[thestackeddeck](https://discord.gg/thestackeddeck).
 
 # Step 2
 
