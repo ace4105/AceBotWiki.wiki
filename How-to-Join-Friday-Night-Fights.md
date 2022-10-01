@@ -21,3 +21,10 @@ You should get a thumbs up reaction from AceBot.
 
 If you want to keep score, at the end of each round, post a screen shot of your mission summary
 and then use the command ***!addscore N***. Where **N** is the number of points you got from the match.
+
+The points come from Kills and Winning the Quick Play match.
+
+* 1 Point Per Kill
+* 1 Point Per QP Win
+
+__Note: If you are keeping score you should wait for the count down for each round so that everyone is in the same number of matches.__
